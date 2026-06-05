@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.playwright-cli/
+.env
+.env.*
+!.env.example
+npm-debug.log*

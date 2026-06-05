@@ -1,0 +1,36 @@
+const currencyFormatter = new Intl.NumberFormat('pt-BR', {
+  style: 'currency',
+  currency: 'BRL',
+})
+
+const percentageFormatter = new Intl.NumberFormat('pt-BR', {
+  minimumFractionDigits: 1,
+  maximumFractionDigits: 1,
+})
+
+const dateFormatter = new Intl.DateTimeFormat('pt-BR', {
+  day: '2-digit',
+  month: '2-digit',
+  year: 'numeric',
+})
+
+export function formatCurrency(value) {
+  return currencyFormatter.format(Number(value || 0))
+}
+
+export function formatPercentage(value) {
+  return `${percentageFormatter.format(Number(value || 0))}%`
+}
+
+export function formatDate(value) {
+  if (!value) return '-'
+  return dateFormatter.format(new Date(`${value}T00:00:00`))
+}
+
+export function getMonthLabel(value) {
+  if (!value) return 'Todos'
+  const [year, month] = value.split('-')
+  return new Intl.DateTimeFormat('pt-BR', { month: 'long', year: 'numeric' }).format(
+    new Date(Number(year), Number(month) - 1, 1),
+  )
+}

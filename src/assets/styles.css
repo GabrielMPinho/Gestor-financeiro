@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #0b0f14;
+}
+
+html {
+  min-height: 100%;
+  background: #0b0f14;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  color: #e5e7eb;
+  background: transparent;
+  font-family: Manrope, Aptos, 'Segoe UI', sans-serif;
+  text-rendering: geometricPrecision;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(122, 167, 255, 0.45) rgba(255, 255, 255, 0.04);
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(122, 167, 255, 0.38);
+  border: 2px solid rgba(5, 7, 10, 0.9);
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+@layer components {
+  .panel {
+    @apply rounded-lg border border-white/[0.08] bg-white/[0.035] shadow-insetline;
+  }
+
+  .panel-subtle {
+    @apply rounded-lg border border-white/[0.07] bg-white/[0.025];
+  }
+
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-aurora-blue/70 focus-visible:ring-offset-2 focus-visible:ring-offset-obsidian-950;
+  }
+
+  .metric-value {
+    @apply font-mono text-[1.3rem] font-semibold leading-none tracking-normal text-white sm:text-[1.65rem];
+  }
+}
