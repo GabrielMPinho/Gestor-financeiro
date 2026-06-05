@@ -7,7 +7,7 @@ import {
   Landmark,
   ReceiptText,
   X,
-} from '@lucide/react'
+} from 'lucide-react'
 import { NavLink } from 'react-router-dom'
 import { Button } from '../ui/Button'
 import { cn } from '../../utils/cn'

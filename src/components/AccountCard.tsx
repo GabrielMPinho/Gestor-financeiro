@@ -1,5 +1,5 @@
 import type { ElementType } from 'react'
-import { Landmark, PiggyBank, Wallet, WalletCards } from '@lucide/react'
+import { Landmark, PiggyBank, Wallet, WalletCards } from 'lucide-react'
 import type { Account } from '../types'
 import { formatCurrency } from '../utils/formatters'
 

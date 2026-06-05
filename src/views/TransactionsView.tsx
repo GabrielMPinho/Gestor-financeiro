@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { Plus } from '@lucide/react'
+import { Plus } from 'lucide-react'
 import { accounts, categories, transactions } from '../data/mockData'
 import type { Transaction } from '../types'
 import { Button } from '../components/ui/Button'

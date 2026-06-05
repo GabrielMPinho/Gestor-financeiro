@@ -1,4 +1,4 @@
-import { ArrowUpRight, Layers3 } from '@lucide/react'
+import { ArrowUpRight, Layers3 } from 'lucide-react'
 import type { Account, Investment } from '../types'
 import { formatCurrency, formatPercentage } from '../utils/formatters'
 

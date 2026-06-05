@@ -9,7 +9,7 @@ import {
   Sparkles,
   Tag,
   Utensils,
-} from '@lucide/react'
+} from 'lucide-react'
 import type { Category } from '../types'
 
 const icons: Record<string, ElementType> = {

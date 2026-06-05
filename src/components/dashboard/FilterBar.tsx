@@ -1,4 +1,4 @@
-import { SlidersHorizontal } from '@lucide/react'
+import { SlidersHorizontal } from 'lucide-react'
 import { Button } from '../ui/Button'
 import { Select, type SelectOption } from '../ui/Select'
 

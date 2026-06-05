@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { Plus } from '@lucide/react'
+import { Plus } from 'lucide-react'
 import { accounts } from '../data/mockData'
 import { formatCurrency } from '../utils/formatters'
 import { AccountCard } from '../components/AccountCard'

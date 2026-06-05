@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { X } from '@lucide/react'
+import { X } from 'lucide-react'
 import { Button } from './Button'
 
 type ModalProps = {

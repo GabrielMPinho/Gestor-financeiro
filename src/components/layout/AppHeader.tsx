@@ -1,4 +1,4 @@
-import { Bell, LogOut, Menu, Search } from '@lucide/react'
+import { Bell, LogOut, Menu, Search } from 'lucide-react'
 import type { User } from '../../types'
 import { Button } from '../ui/Button'
 

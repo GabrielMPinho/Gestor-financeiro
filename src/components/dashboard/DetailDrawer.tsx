@@ -1,4 +1,4 @@
-import { ArrowUpRight, X } from '@lucide/react'
+import { ArrowUpRight, X } from 'lucide-react'
 import type { Account, Category, DetailModel } from '../../types'
 import { formatCurrency, formatDate } from '../../utils/formatters'
 import { Button } from '../ui/Button'
