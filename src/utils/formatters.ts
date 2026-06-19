@@ -14,12 +14,22 @@ const dateFormatter = new Intl.DateTimeFormat('pt-BR', {
   year: 'numeric',
 })
 
+const shortDateFormatter = new Intl.DateTimeFormat('pt-BR', {
+  day: '2-digit',
+  month: '2-digit',
+})
+
 export function formatCurrency(value: number) {
   return currencyFormatter.format(Number(value || 0))
 }
 
 export function formatPercentage(value: number) {
   return `${percentageFormatter.format(Number(value || 0))}%`
+}
+
+export function formatSignedPercentage(value: number) {
+  const normalizedValue = Number(value || 0)
+  return `${normalizedValue > 0 ? '+' : ''}${formatPercentage(normalizedValue)}`
 }
 
 export function formatDate(value: string) {
